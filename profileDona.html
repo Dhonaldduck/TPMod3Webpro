@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Profil Pribadi</title>
+</head>
+<body>
+  <!-- Judul utama halaman -->
+  <h1>Profil Pribadi</h1>
+
+  <!-- Div untuk membungkus foto profil dan video -->
+  <div style="display: flex; gap: 20px;">
+    <!-- img: untuk menampilkan foto profil -->
+    <div>
+      <h3>Foto Profil</h3>
+      <img src="dona.png" alt="Foto Profil" width="200">
+    </div>
+
+    <!-- video: untuk menampilkan video perkenalan -->
+    <div>
+      <h3>Video Perkenalan</h3>
+      <video width="320" height="240" controls>
+        <source src="video.mp4" type="video/mp4">
+        Browser anda tidak mendukung tag video.
+      </video>
+    </div>
+  </div>
+
+  <!-- Bagian tentang saya -->
+  <h2>Tentang Saya</h2>
+  <p>Halo! Saya adalah seorang pengembang web yang sedang antusias belajar dengan passion di bidang teknologi dan desain kreatif.</p>
+
+  <!-- Table: untuk menampilkan keterampilan -->
+  <h2>Keterampilan</h2>
+  <table border="1" cellpadding="5">
+    <tr>
+      <!-- th: header kolom -->
+      <th>Keterampilan</th>
+      <th>Tingkat</th>
+    </tr>
+    <tr>
+      <!-- td: isi tabel -->
+      <td>HTML/CSS</td>
+      <td>Mahir</td>
+    </tr>
+    <tr>
+      <td>JavaScript</td>
+      <td>Menengah</td>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td>Pemula</td>
+    </tr>
+  </table>
+
+  <!-- Form: untuk membuat formulir kontak -->
+  <h2>Hubungi Saya</h2>
+  <form action="#" method="post">
+    <!-- input: untuk masukan teks -->
+    <label for="nama">Nama:</label><br>
+    <input type="text" id="nama" name="nama"><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label for="pesan">Pesan:</label><br>
+    <!-- textarea: untuk input teks panjang -->
+    <textarea id="pesan" name="pesan" rows="4" cols="40"></textarea><br><br>
+
+    <!-- button: untuk mengirim form -->
+    <button type="submit">Kirim Pesan</button>
+  </form>
+
+  <!-- A (anchor): untuk menampilkan tautan ke media sosial -->
+  <h3>Media Sosial:</h3>
+  <a href="https://linkedin.com/in/dhona-aribah-6b051225b" target="_blank">LinkedIn</a> | 
+  <a href="https://github.com/Dhonaldduck" target="_blank">GitHub</a> | 
+  <a href="https://x.com/holywugs" target="_blank">Twitter</a>
+
+</body>
+</html>
